@@ -1,0 +1,30 @@
+:root {
+  color-scheme: light;
+  --bg: #f4f7f1;
+  --surface: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --border: #dbe4d3;
+  --accent: #4caf50;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: radial-gradient(circle at top, #f9fcf6 0%, var(--bg) 58%, #edf3e6 100%);
+  color: var(--text);
+}
+
+body {
+  font-family: var(--font-inter), sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}

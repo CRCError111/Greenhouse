@@ -1,0 +1,44 @@
+ИНСТРУКЦИЯ ПО ПРОШИВКЕ В ARDUINO IDE
+=====================================
+
+1. УСТАНОВКА ARDUINO IDE
+   - Скачайте с https://www.arduino.cc/en/software
+   - Установите версию 1.8.19 или новее (рекомендуется 2.x)
+
+2. УСТАНОВКА БИБЛИОТЕК
+   - Откройте Arduino IDE
+   - Скетч → Подключить библиотеку → Управление библиотеками
+   - Найдите и установите:
+     * RadioLib by Jan Gromeš
+     * ArduinoJson by Benoit Blanchon
+     * PubSubClient by Nick O'Leary
+     * ESPAsyncWebServer by me-no-dev
+     * AsyncTCP by me-no-dev
+
+3. НАСТРОЙКА ПЛАТ
+
+   Для датчика (ATtiny1614):
+   - Файл → Настройки → Добавьте URL:
+     https://raw.githubusercontent.com/SpenceKonde/megaTinyCore/master/package_megaTinyCore_index.json
+   - Инструменты → Плата → Менеджер плат → Установите megaTinyCore
+   - Выберите плату: ATtiny1614
+   - Программатор: jtag2updi или SerialUPDI
+
+   Для мотора (ATMega328P):
+   - Выберите плату: Arduino Nano
+   - Процессор: ATmega328P
+
+   Для ESP32:
+   - Файл → Настройки → Добавьте URL:
+     https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+   - Инструменты → Плата → Менеджер плат → Установите ESP32
+   - Выберите плату: ESP32 Dev Module
+
+4. ПРОШИВКА
+   - Откройте соответствующий .ino файл
+   - Выберите порт (Инструменты → Порт)
+   - Нажмите кнопку "Загрузить"
+
+5. ПРОВЕРКА
+   - Откройте Монитор порта (115200 бод)
+   - Проверьте сообщения об инициализации

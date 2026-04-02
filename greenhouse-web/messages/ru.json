@@ -1,0 +1,124 @@
+{
+  "common": {
+    "loading": "Загрузка...",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "delete": "Удалить",
+    "edit": "Редактировать",
+    "search": "Поиск",
+    "noData": "Нет данных"
+  },
+  "navigation": {
+    "dashboard": "Дашборд",
+    "sensors": "Датчики",
+    "motors": "Краны",
+    "settings": "Настройки",
+    "billing": "Тарифы",
+    "logout": "Выйти"
+  },
+  "sensors": {
+    "title": "Датчики влажности",
+    "add": "Добавить датчик",
+    "code": "Код датчика",
+    "sleepTime": "Интервал сна (мин)",
+    "threshold": "Порог влажности (%)",
+    "motor": "Привязка к мотору",
+    "bed": "Грядка",
+    "moisture": "Влажность",
+    "battery": "Батарея",
+    "status": "Статус",
+    "online": "Онлайн",
+    "timeout": "Тайм-аут",
+    "lowBattery": "Низкий заряд"
+  },
+  "motors": {
+    "title": "Управление кранами",
+    "add": "Добавить кран",
+    "code": "Код мотора",
+    "openTime": "Время открытия (сек)",
+    "bed": "Грядка",
+    "state": "Состояние",
+    "open": "Открыт",
+    "closed": "Закрыт",
+    "lastAction": "Последнее действие",
+    "manualOpen": "Открыть вручную",
+    "manualClose": "Закрыть вручную"
+  },
+  "settings": {
+    "title": "Настройки",
+    "wifi": {
+      "title": "WiFi",
+      "ssid": "SSID сети",
+      "password": "Пароль"
+    },
+    "mqtt": {
+      "title": "MQTT сервер",
+      "host": "Адрес сервера",
+      "port": "Порт",
+      "username": "Пользователь",
+      "password": "Пароль"
+    },
+    "profile": {
+      "title": "Профиль",
+      "name": "Имя",
+      "email": "Email",
+      "language": "Язык"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Вход",
+      "email": "Email",
+      "password": "Пароль",
+      "submit": "Войти",
+      "forgotPassword": "Забыли пароль?",
+      "noAccount": "Нет аккаунта?"
+    },
+    "register": {
+      "title": "Регистрация",
+      "name": "Имя",
+      "email": "Email",
+      "password": "Пароль",
+      "confirmPassword": "Подтвердите пароль",
+      "submit": "Зарегистрироваться",
+      "hasAccount": "Уже есть аккаунт?"
+    }
+  },
+  "billing": {
+    "title": "Тарифные планы",
+    "current": "Текущий план",
+    "upgrade": "Улучшить",
+    "devices": "Устройства",
+    "storage": "Хранение данных",
+    "support": "Поддержка",
+    "plans": {
+      "free": {
+        "name": "Бесплатный",
+        "price": "0 ₽",
+        "devices": "До 3 устройств",
+        "storage": "7 дней"
+      },
+      "pro": {
+        "name": "Pro",
+        "price": "999 ₽/мес",
+        "devices": "До 20 устройств",
+        "storage": "1 год"
+      },
+      "business": {
+        "name": "Business",
+        "price": "4999 ₽/мес",
+        "devices": "Безлимит",
+        "storage": "Бессрочно"
+      }
+    }
+  },
+  "alerts": {
+    "saveSuccess": "Настройки сохранены",
+    "saveError": "Ошибка сохранения",
+    "deleteSuccess": "Удалено успешно",
+    "deleteError": "Ошибка удаления",
+    "sensorTimeout": "Датчик не выходит на связь",
+    "lowBattery": "Низкий заряд батареи",
+    "lowMoisture": "Требуется полив"
+  }
+}

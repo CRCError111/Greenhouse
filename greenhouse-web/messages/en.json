@@ -1,0 +1,124 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search",
+    "noData": "No data"
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "sensors": "Sensors",
+    "motors": "Valves",
+    "settings": "Settings",
+    "billing": "Billing",
+    "logout": "Logout"
+  },
+  "sensors": {
+    "title": "Moisture Sensors",
+    "add": "Add Sensor",
+    "code": "Sensor Code",
+    "sleepTime": "Sleep Interval (min)",
+    "threshold": "Moisture Threshold (%)",
+    "motor": "Motor Assignment",
+    "bed": "Bed",
+    "moisture": "Moisture",
+    "battery": "Battery",
+    "status": "Status",
+    "online": "Online",
+    "timeout": "Timeout",
+    "lowBattery": "Low Battery"
+  },
+  "motors": {
+    "title": "Valve Control",
+    "add": "Add Valve",
+    "code": "Motor Code",
+    "openTime": "Open Time (sec)",
+    "bed": "Bed",
+    "state": "State",
+    "open": "Open",
+    "closed": "Closed",
+    "lastAction": "Last Action",
+    "manualOpen": "Open Manual",
+    "manualClose": "Close Manual"
+  },
+  "settings": {
+    "title": "Settings",
+    "wifi": {
+      "title": "WiFi",
+      "ssid": "Network SSID",
+      "password": "Password"
+    },
+    "mqtt": {
+      "title": "MQTT Server",
+      "host": "Server Host",
+      "port": "Port",
+      "username": "Username",
+      "password": "Password"
+    },
+    "profile": {
+      "title": "Profile",
+      "name": "Name",
+      "email": "Email",
+      "language": "Language"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Login",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Sign In",
+      "forgotPassword": "Forgot password?",
+      "noAccount": "No account?"
+    },
+    "register": {
+      "title": "Register",
+      "name": "Name",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "submit": "Sign Up",
+      "hasAccount": "Already have an account?"
+    }
+  },
+  "billing": {
+    "title": "Subscription Plans",
+    "current": "Current Plan",
+    "upgrade": "Upgrade",
+    "devices": "Devices",
+    "storage": "Data Storage",
+    "support": "Support",
+    "plans": {
+      "free": {
+        "name": "Free",
+        "price": "$0",
+        "devices": "Up to 3 devices",
+        "storage": "7 days"
+      },
+      "pro": {
+        "name": "Pro",
+        "price": "$12/month",
+        "devices": "Up to 20 devices",
+        "storage": "1 year"
+      },
+      "business": {
+        "name": "Business",
+        "price": "$60/month",
+        "devices": "Unlimited",
+        "storage": "Forever"
+      }
+    }
+  },
+  "alerts": {
+    "saveSuccess": "Settings saved",
+    "saveError": "Save error",
+    "deleteSuccess": "Deleted successfully",
+    "deleteError": "Delete error",
+    "sensorTimeout": "Sensor offline",
+    "lowBattery": "Low battery",
+    "lowMoisture": "Watering required"
+  }
+}
